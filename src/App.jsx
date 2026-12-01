@@ -9,7 +9,6 @@ import ContentCreator from './components/ContentCreator'
 import Internships from './components/Internships'
 import Leadership from './components/Leadership'
 import Certificates from './components/Certificates'
-import SoftSkills from './components/SoftSkills'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 
@@ -27,7 +26,6 @@ function App() {
       <Internships />
       <Leadership />
       <Certificates />
-      <SoftSkills />
       <Contact />
       <Footer />
     </>

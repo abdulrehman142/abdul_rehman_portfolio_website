@@ -1,4 +1,4 @@
-import { contentCreation, socialLinks } from '../data/portfolioData';
+import { contentCreation } from '../data/portfolioData';
 
 const CreatorCard = ({ category, index }) => (
   <div 
@@ -59,9 +59,7 @@ const ContentCreator = () => {
           {contentCreation.categories.map((category, index) => (
             <a 
               key={category.title}
-              href={socialLinks.portfolio}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={category.href}
               className="block"
             >
               <CreatorCard category={category} index={index} />
@@ -72,15 +70,13 @@ const ContentCreator = () => {
         {/* Instagram CTA */}
         <div data-aos="fade-up" data-aos-delay="400" className="mt-16 flex justify-center">
           <a
-            href={socialLinks.portfolio}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#projects"
             className="flex items-center gap-3 px-8 py-4 rounded-full bg-[#ff2a2a] text-white font-bold text-lg hover:bg-red-600 hover:shadow-[0_0_30px_rgba(255,42,42,0.4)] transition-all duration-500 group"
           >
             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
               <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm7.93 9h-3.05a15.94 15.94 0 00-1.19-5.03A8.03 8.03 0 0119.93 11zM12 4c.84 1.2 2.1 3.85 2.42 7H9.58C9.9 7.85 11.16 5.2 12 4zM8.31 5.97A15.94 15.94 0 007.12 11H4.07a8.03 8.03 0 014.24-5.03zM4.07 13h3.05c.16 1.83.6 3.52 1.19 5.03A8.03 8.03 0 014.07 13zm7.93 7c-.84-1.2-2.1-3.85-2.42-7h4.84c-.32 3.15-1.58 5.8-2.42 7zm3.69-1.97c.59-1.51 1.03-3.2 1.19-5.03h3.05a8.03 8.03 0 01-4.24 5.03z" />
             </svg>
-            View Full Portfolio
+            View Projects
             <svg className="w-5 h-5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
             </svg>

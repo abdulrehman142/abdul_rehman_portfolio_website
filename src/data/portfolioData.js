@@ -153,6 +153,7 @@ export const contentCreation = {
         "Building practical AI features including OCR, recommendation flows, and neural network-based solutions.",
       stats: "AI/ML Projects",
       icon: "AI",
+      href: "#projects",
     },
     {
       title: "Full-Stack Systems",
@@ -160,6 +161,7 @@ export const contentCreation = {
         "Developing responsive web applications with robust APIs, auth flows, and scalable architecture.",
       stats: "Production Workflows",
       icon: "FS",
+      href: "#projects",
     },
     {
       title: "MLOps Practices",
@@ -167,6 +169,7 @@ export const contentCreation = {
         "Applying MLflow, DVC, Docker, and cloud integrations for reproducible model development and deployment.",
       stats: "Model Lifecycle",
       icon: "ML",
+      href: "#skills",
     },
     {
       title: "Leadership & Outreach",
@@ -174,6 +177,7 @@ export const contentCreation = {
         "Driving student engagement, ambassador initiatives, and cross-functional collaboration in campus communities.",
       stats: "Community Impact",
       icon: "LD",
+      href: "#education",
     },
   ],
 };
@@ -192,13 +196,6 @@ export const leadershipList = [
       "Promoted campus awareness and student engagement. Completed certified leadership training and peer outreach as Campus Ambassador.",
     role: "Campus Ambassador · Jul 2026 – Present",
     badge: "Current",
-  },
-  {
-    title: "FAST Business Club",
-    description:
-      "Led execution support and coordination as Deputy Head, enabling event planning and team alignment.",
-    role: "Deputy Head",
-    badge: "Leadership",
   },
   {
     title: "Young Ravians Club (GCU)",
@@ -234,11 +231,19 @@ export const educationTimeline = [
     badge: "Education",
   },
   {
-    title: "Beaconhouse",
+    title: "Divisional Public School",
     role: "SSC - Science",
-    period: "2008 - 2021",
+    period: "2018 - 2021",
     description:
-      "Completed school education with a science focus, building the base for future engineering and computing studies.",
+      "Completed secondary school education with a science focus.",
+    badge: "Education",
+  },
+  {
+    title: "Beaconhouse",
+    role: "Early education",
+    period: "2008 - 2018",
+    description:
+      "Completed early education at Beaconhouse.",
     badge: "Education",
   },
 ];
@@ -291,49 +296,6 @@ export const internshipsList = [
       "Model experimentation and pipeline support",
     ],
     tech: ["Python", "TensorFlow", "Keras", "Deep Learning", "Machine Learning"],
-  },
-];
-
-export const softSkillsList = [
-  {
-    name: "Problem Solving",
-    icon: "PS",
-    desc: "Turning ambiguous requirements into structured, high-impact engineering solutions.",
-  },
-  {
-    name: "Communication",
-    icon: "CM",
-    desc: "Clear technical and business communication across teams and stakeholders.",
-  },
-  {
-    name: "Leadership",
-    icon: "LD",
-    desc: "Leading initiatives in clubs and ambassador programs with ownership and consistency.",
-  },
-  {
-    name: "Collaboration",
-    icon: "CL",
-    desc: "Working effectively across AI, full-stack, and enterprise-focused teams.",
-  },
-  {
-    name: "Adaptability",
-    icon: "AD",
-    desc: "Rapidly learning new frameworks, tooling, and workflows as project needs evolve.",
-  },
-  {
-    name: "Execution",
-    icon: "EX",
-    desc: "Delivering practical outcomes with disciplined implementation and quality focus.",
-  },
-  {
-    name: "Ownership",
-    icon: "OW",
-    desc: "Taking responsibility for outcomes, reliability, and long-term maintainability.",
-  },
-  {
-    name: "Growth Mindset",
-    icon: "GM",
-    desc: "Continuously improving through feedback, experimentation, and measurable progress.",
   },
 ];
 
@@ -449,6 +411,68 @@ export const projects = [
     },
     isFlagship: false,
   },
+  {
+    id: "nurtureshield",
+    number: "06",
+    badge: "Privacy-Conscious URL Analysis",
+    title: "NurtureShield",
+    description:
+      "A URL analysis service that combines a machine-learning model trained on 31 URL features with checks for suspicious patterns, brand lookalikes, Unicode homographs, and embedded redirects. It analyzes URLs as text without resolving domains or fetching destination pages, and returns a verdict, risk level, model probability where applicable, and contributing URL characteristics.",
+    techTags: [
+      "Python",
+      "FastAPI",
+      "scikit-learn",
+      "Pydantic",
+      "IDNA",
+      "tldextract",
+      "Pytest",
+    ],
+    links: {},
+    isFlagship: false,
+  },
+  {
+    id: "feeder-24",
+    number: "07",
+    badge: "Energy Grid Optimization",
+    title: "FEEDER-24",
+    description:
+      "An energy grid decision-support project for forecasting electricity demand, predicting feeder trip risk, and planning 24-hour dispatch under supply constraints. It combines historical feature engineering and chronological validation in a dashboard, with MLflow experiment tracking and DVC data versioning. Historical validation achieved 0.351 MW demand RMSE and 0.954 R², with 0.756 ROC-AUC and 0.260 F1 for trip-risk prediction.",
+    techTags: [
+      "React",
+      "FastAPI",
+      "Machine Learning",
+      "MLflow",
+      "DVC",
+      "Time-Series Forecasting",
+      "Optimization",
+    ],
+    links: {
+      github: "https://lnkd.in/d72f3cUS",
+    },
+    isFlagship: false,
+  },
+  {
+    id: "cardiofy",
+    number: "08",
+    badge: "Explainable Health ML",
+    title: "Cardiofy",
+    description:
+      "An experimental heart disease prediction app. A calibrated scikit-learn SVM estimates a prediction and probability from age and optional clinical measurements, while SHAP provides explanations of input contributions. The ML workflow uses MLflow and DVC, and the app runs with Docker Compose. This is an educational research project, not a medical diagnostic tool.",
+    techTags: [
+      "React",
+      "Vite",
+      "FastAPI",
+      "scikit-learn",
+      "SHAP",
+      "MLflow",
+      "DVC",
+      "Docker Compose",
+    ],
+    links: {
+      github: "https://lnkd.in/ddy8yf-K",
+    },
+    isFlagship: false,
+  },
 ];
 
 export const certificates = {
@@ -479,16 +503,6 @@ export const education = {
   graduation: "2027",
   twelfth: "HSSC Pre-Engineering (2021-2023), Government College University Lahore",
   tenth: "SSC Science (2008-2021), Beaconhouse",
-};
-
-export const footerContent = {
-  taglines: [
-    "Software Engineering & AI/ML",
-    "Python · FastAPI · React · Next.js",
-    "Scalable Web & Intelligent Systems",
-  ],
-  credential: "BS Computer Science · FAST NUCES (2023-2027)",
-  copyright: `© ${new Date().getFullYear()} Abdul Rehman | Built with React`,
 };
 
 // Contact form posts to FormSubmit so messages land in the inbox below.
